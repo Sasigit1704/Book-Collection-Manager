@@ -1,0 +1,6 @@
+@BookCollectionManagerApi_HostAddress = http://localhost:5019
+
+GET {{BookCollectionManagerApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
